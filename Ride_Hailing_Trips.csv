@@ -1,0 +1,7 @@
+Trip_ID,Vehicle_Type,Pickup_Hour,Distance_km,Fare_Rs,Surge_Multiplier,Wait_Time_min,Trip_Date
+T01,Auto,9,5.2,110,1.0,4,2025-04-01
+T02,Sedan,18,14.8,420,1.6,9,2025-04-01
+T03,Bike,13,3.5,55,1.0,3,2025-04-02
+T04,SUV,21,22.0,780,1.8,11,2025-04-02
+T05,Sedan,8,10.4,290,1.2,6,2025-04-03
+T06,Auto,19,6.8,170,1.5,7,2025-04-03

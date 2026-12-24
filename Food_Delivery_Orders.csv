@@ -1,0 +1,7 @@
+Order_ID,City,Cuisine,Distance_km,Prep_Time_min,Delivery_Time_min,Order_Value_Rs,Rating
+O01,Chennai,South Indian,3.2,12,28,340,4.6
+O02,Pune,Chinese,6.5,18,45,520,3.9
+O03,Chennai,Biryani,4.8,20,38,610,4.3
+O04,Delhi,North Indian,8.1,15,52,480,3.5
+O05,Pune,Pizza,2.4,10,22,690,4.8
+O06,Delhi,Biryani,5.6,22,47,560,4.0
